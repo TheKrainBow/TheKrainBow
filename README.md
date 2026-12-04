@@ -51,8 +51,8 @@ Je prends des missions de développement **web et mobile** (applications Flutter
 ---
 
 <p align="center">
-  <sub>Merci d'être passé par là ! ⭐</sub>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mathieu-agostini-953b89241"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.malt.fr/profile/mathieuagostini"><img src="https://img.shields.io/badge/Malt-FC5757?style=flat-square&logoColor=white" alt="Malt"></a>
-  <a href="mailto:mathieu.agostini0@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <small>Merci d'être passé par là ! ⭐</small>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mathieu-agostini-953b89241"><img align="middle" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.malt.fr/profile/mathieuagostini"><img align="middle" src="https://img.shields.io/badge/Malt-FC5757?style=flat-square&logoColor=white" alt="Malt"></a>
+  <a href="mailto:mathieu.agostini0@gmail.com"><img align="middle" src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
