@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.malt.fr/profile/TON-PROFIL"><img src="https://img.shields.io/badge/Malt-FC5757?style=for-the-badge&logoColor=white" alt="Malt"></a>
-  <a href="mailto:ton.email@example.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/mathieu-agostini-953b89241"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.malt.fr/profile/mathieuagostini"><img src="https://img.shields.io/badge/Malt-FC5757?style=for-the-badge&logoColor=white" alt="Malt"></a>
+  <a href="mailto:mathieu.agostini0@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
