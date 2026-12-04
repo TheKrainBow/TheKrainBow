@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">Salut, moi c'est Mathieu 👋</h1>
 
-<!--
-**TheKrainBow/TheKrainBow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Développeur web & mobile fullstack · Nice, France 🌴<br>
+  Go · React · Flutter · Docker · DevOps · IA agentique
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.malt.fr/profile/TON-PROFIL"><img src="https://img.shields.io/badge/Malt-FC5757?style=for-the-badge&logoColor=white" alt="Malt"></a>
+  <a href="mailto:ton.email@example.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 À propos
+
+- 🎓 Formé à **42 Nice**, où j'ai aussi travaillé comme développeur sur les outils internes de l'école
+- 🔧 Backend en **Go** (API GraphQL, base **Dgraph**), frontend en **React**, mobile en **Flutter**
+- 🐳 À l'aise de la conception jusqu'au déploiement : **Docker**, **Proxmox**, **Ansible**, CI/CD
+- 🤖 Je travaille sur l'**IA agentique** chez Orange : harnais, skills et bonnes pratiques pour les équipes de développement
+- 📱 Application mobile publiée sur l'App Store
+
+## 🛠️ Stack
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Dgraph](https://img.shields.io/badge/Dgraph-F5426C?style=flat-square&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 🚀 Projets
+
+| Projet | Description |
+|---|---|
+| [**Pan Bagnat**](https://github.com/TheKrainBow/42-pan-bagnat) | Plateforme modulaire sous Docker : chaque module est une application web (Go, React, PostgreSQL). Module de webhooks, environnements de staging par module. |
+| [**Planit**](https://github.com/TheKrainBow/Plan-it) | Application mobile Flutter de gestion d'événements et de chat temporaire, publiée sur l'App Store (iOS et Android). |
+| [**Tania**](https://tania.maagosti.fr) | Application mobile et web, avec backend Firebase. |
+
+## 💼 Expérience
+
+- **Consultant DevOps (SQUAD) · mission chez Orange** — transition agentique : mise en place d'un harnais IA (Agentic Repo) et de skills pour aider les développeurs à utiliser l'IA (onboarding, création de nouveaux dépôts avec AGENTS.md)
+- **Développeur · 42 Nice** — ADM (refonte de la plateforme d'administration), Watchdog (suivi de présence via le contrôle d'accès), ARC (console Ansible), Pan Bagnat
+- **Développeur backend · Jobpass** — API GraphQL en Go, base Dgraph, migrations de schéma, tests d'intégration et E2E, refonte du système d'entreprises pour gérer les holdings
+
+## 🤝 Freelance
+
+Je prends des missions de développement **web et mobile** (applications Flutter, sites et applications React, API Go) pour des startups, TPE/PME et associations, à **Nice et Sophia-Antipolis** ou à distance.
+
+👉 Décrivez-moi votre besoin via [Malt](https://www.malt.fr/profile/TON-PROFIL) ou par [e-mail](mailto:ton.email@example.com).
+
+---
+
+<p align="center">
+  <sub>Merci d'être passé par là ! ⭐</sub>
+</p>
