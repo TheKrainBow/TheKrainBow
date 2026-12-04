@@ -34,7 +34,7 @@
 |---|---|
 | [**Pan&nbsp;Bagnat**](https://github.com/TheKrainBow/42-pan-bagnat) | Plateforme modulaire sous Docker : chaque module est une application web (Go, React, PostgreSQL). Module de webhooks, environnements de staging par module. |
 | [**Planit**](https://github.com/TheKrainBow/Plan-it) | Application mobile Flutter de gestion d'événements et de chat temporaire, publiée sur l'App Store (iOS et Android). |
-| [**Tania**](https://tania.maagosti.fr) | Application mobile et web, avec backend Firebase. |
+| [**Tania**](https://tania.maagosti.fr) | Application mobile et web (Flutter) pour une agente immobilière, backend Go et PostgreSQL. |
 
 ## 💼 Expérience
 
